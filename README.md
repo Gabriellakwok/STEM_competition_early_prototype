@@ -1,4 +1,5 @@
 # AI Sandbox Escape — A STEM Competition Study
+## AI generated code for proof that logic works properly, also as an early demonstration. NOT PART OF PROJECT, but to document.
 
 ## See PROPOSOL.md for more details
 
